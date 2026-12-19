@@ -1,0 +1,55 @@
+.contact-card {
+  max-width: 600px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 36px;
+  border-radius: 18px;
+  box-shadow: 0 4px 16px rgba(74, 37, 116, 0.06);
+}
+
+.contact-card h1 {
+  color: #3b1e54;
+  margin-bottom: 8px;
+}
+
+.contact-card > p {
+  color: #554962;
+  margin-bottom: 24px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px 14px;
+  border: 1px solid #d4bee4;
+  border-radius: 10px;
+  font-size: 14px;
+  outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #4a2574;
+}
+
+.contact-status {
+  margin-top: 16px;
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+.contact-status.success {
+  background-color: #f3e8ff;
+  color: #4a2574;
+}
+
+.contact-status.error {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
