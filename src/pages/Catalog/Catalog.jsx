@@ -33,7 +33,7 @@ const initialData = [
   },
   {
     id: 5,
-    name: "Binafsha stol-stullar",
+    name: "Stol-Stullar",
     category: "O'rindiq",
     price: 220000,
     image: "/images/purple%20Table-chairs.jpg",
@@ -42,7 +42,7 @@ const initialData = [
     id: 6,
     name: " qoshiqlar  to'plami",
     category: "Qoshiqlar",
-    price: 555000,
+    price: 50000,
     image: "/images/purple%20spoons.jpg",
   },
   {
@@ -54,9 +54,9 @@ const initialData = [
   },
   {
     id: 8,
-    name: "2 tadan ko'p xaridingiz uchun +1 sovg'a to'plami",
+    name: "Birthday giftBox",
     category: "Sovg'a",
-    price: 100000,
+    price: 250000,
     image: "/images/purple%20gift.jpg",
   },
 ];
